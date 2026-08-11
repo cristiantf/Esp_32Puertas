@@ -55,9 +55,9 @@ gantt
 **Entregables:**
 - [x] Esquema SQL completo (`database.sql`)
 - [x] Estructura del proyecto creada
-- [ ] Base de datos creada en MySQL
-- [ ] Datos de prueba insertados
-- [ ] Repositorio Git con `.gitignore`
+- [x] Base de datos creada en MySQL (XAMPP)
+- [x] Datos iniciales insertados (4 dispositivos + admin con bcrypt)
+- [x] Repositorio Git con `.gitignore` — Push a GitHub
 
 **Criterios de Aceptación:**
 - Las tablas se crean sin errores
@@ -258,9 +258,9 @@ gantt
 
 | Sprint | Fase | % Individual | % Acumulado | Estado |
 |--------|------|:------------:|:-----------:|--------|
-| Sprint 1 | Fundamentos | 12.5% | 12.5% | 🟡 En progreso |
-| Sprint 2 | Fundamentos | 12.5% | 25.0% | 🟡 En progreso |
-| Sprint 3 | Core | 12.5% | 37.5% | 🟡 En progreso |
+| Sprint 1 | Fundamentos | 12.5% | 12.5% | ✅ Completado |
+| Sprint 2 | Fundamentos | 12.5% | 25.0% | 🟡 En progreso (adelantado) |
+| Sprint 3 | Core | 12.5% | 37.5% | 🟡 En progreso (adelantado) |
 | Sprint 4 | Core | 12.5% | 50.0% | ⚪ Pendiente |
 | Sprint 5 | Integración | 12.5% | 62.5% | ⚪ Pendiente |
 | Sprint 6 | Integración | 12.5% | 75.0% | ⚪ Pendiente |
